@@ -146,6 +146,84 @@
                 onchange="recuperarRespaldo(this)"
                 hidden>
 
+
+            <!-- GUÍA -->
+
+            <div class="tarjeta contacto" id="tarjetaGuia">
+
+                <h2 data-t="guia_titulo"></h2>
+
+                <p data-t="guia_texto"></p>
+
+                <p id="guiaIdioma" data-t="guia_idioma"></p>
+
+                <a
+                    id="comprarChile"
+                    class="btn-whatsapp"
+                    data-enlace="pagoChile"
+                    target="_blank"
+                    rel="noopener"></a>
+
+                <details class="otro-pais">
+
+                    <summary id="comprarOtroPais" class="btn-whatsapp claro"></summary>
+
+                    <p id="pasoPaypal"></p>
+
+                    <p class="correo-paypal">fstecnicos@gmail.com</p>
+
+                </details>
+
+                <p class="despues-pago" data-t="guia_despues"></p>
+
+                <a
+                    class="btn-whatsapp claro"
+                    data-whatsapp="mensaje_guia"
+                    data-t="guia_comprobante"
+                    target="_blank"
+                    rel="noopener"></a>
+
+            </div>
+
+
+            <!-- CONTACTO -->
+
+            <div class="tarjeta contacto">
+
+                <h2 data-t="contacto_titulo"></h2>
+
+                <p data-t="contacto_texto"></p>
+
+                <a
+                    class="btn-whatsapp"
+                    data-whatsapp="mensaje_comprar"
+                    data-t="contacto_comprar"
+                    target="_blank"
+                    rel="noopener"></a>
+
+                <a
+                    class="btn-whatsapp claro"
+                    data-whatsapp="mensaje_consulta"
+                    data-t="contacto_consulta"
+                    target="_blank"
+                    rel="noopener"></a>
+
+                <a
+                    class="btn-whatsapp claro"
+                    data-enlace="precios"
+                    data-t="contacto_precios"
+                    target="_blank"
+                    rel="noopener"></a>
+
+                <a
+                    class="btn-whatsapp claro"
+                    data-enlace="redes"
+                    data-t="contacto_redes"
+                    target="_blank"
+                    rel="noopener"></a>
+
+            </div>
+
         </section>
 
 
@@ -368,11 +446,11 @@
 
         <div>INCUBAELECTRO · AVES TENO</div>
 
-        <div>📧 avesteno@gmail.com</div>
+        <div>📧 <a href="mailto:avesteno@gmail.com">avesteno@gmail.com</a></div>
 
-        <div>📧 incubaelectrochile@gmail.com</div>
+        <div>📧 <a href="mailto:incubaelectrochile@gmail.com">incubaelectrochile@gmail.com</a></div>
 
-        <div>📱 +56 9 6434 7706</div>
+        <div>📱 <a data-whatsapp="mensaje_consulta" target="_blank" rel="noopener">+56 9 6434 7706</a></div>
 
         <div class="lema">CRECEMOS JUNTOS</div>
 

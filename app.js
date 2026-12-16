@@ -16,6 +16,26 @@ const PERDIDA_NORMAL = 12;
 
 const HORA_AVISO = "090000";
 
+/* Número de WhatsApp con código de país, sin + ni espacios */
+
+const WHATSAPP = "56964347706";
+
+/* Venta de la guía y enlaces de Aves Teno */
+
+const PRECIO_CHILE = "$5.000";
+
+const PRECIO_OTRO_PAIS = "USD 5";
+
+const ENLACES = {
+    pagoChile: "https://www.tuu.cl/GuiaIncubacion",
+    precios: "https://drive.google.com/file/d/1I21e2060RhWza721xfSygoiy03Ks1kuO/view",
+    redes: "https://linktr.ee/AvesTeno"
+};
+
+/* Bajo este % de nacimientos se recomienda la guía */
+
+const RECOMENDAR_GUIA_BAJO = 80;
+
 
 /* =========================================================
    IDIOMA
@@ -63,6 +83,27 @@ function traducirPagina() {
 
     document.querySelectorAll("[data-ej]").forEach(function(e) {
         e.placeholder = t(e.dataset.ej);
+    });
+
+    el("comprarChile").textContent =
+        t("guia_chile", { p: PRECIO_CHILE });
+
+    el("comprarOtroPais").textContent =
+        t("guia_otro", { p: PRECIO_OTRO_PAIS });
+
+    el("pasoPaypal").textContent =
+        t("guia_paypal", { p: PRECIO_OTRO_PAIS });
+
+    mostrarSi("guiaIdioma", t("guia_idioma") !== "");
+
+    document.querySelectorAll("[data-enlace]").forEach(function(e) {
+        e.href = ENLACES[e.dataset.enlace];
+    });
+
+    document.querySelectorAll("[data-whatsapp]").forEach(function(e) {
+        e.href =
+            "https://wa.me/" + WHATSAPP + "?text=" +
+            encodeURIComponent(t(e.dataset.whatsapp));
     });
 
     document
@@ -1774,7 +1815,42 @@ function mostrarResultados() {
                 `;
             }).join("")}
         </div>
+        ${recomendarGuia(c)}
     `;
+
+}
+
+
+function recomendarGuia(c) {
+
+    const resultado =
+        c.sobreFertiles === null ? c.sobreCargados : c.sobreFertiles;
+
+    if (
+        !c.finalizada ||
+        resultado === null ||
+        resultado >= RECOMENDAR_GUIA_BAJO
+    ) {
+        return "";
+    }
+
+    return `
+        <div class="recordatorio mejorar">
+            <p>${t("mejorar_texto")}</p>
+            <button class="btn-principal" onclick="irAGuia()">
+                ${t("mejorar_boton")}
+            </button>
+        </div>
+    `;
+
+}
+
+
+function irAGuia() {
+
+    mostrarPantalla("inicio");
+
+    el("tarjetaGuia").scrollIntoView({ behavior: "smooth" });
 
 }
 

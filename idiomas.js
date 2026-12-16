@@ -227,7 +227,28 @@ const TEXTOS = {
         x_peso: "Peso (g)",
         x_archivo: "todas_las_incubaciones",
         x_respaldo: "Respaldo",
-        x_avisos: "Avisos"
+        x_avisos: "Avisos",
+
+        contacto_titulo: "¿Necesitas una incubadora o ayuda?",
+        contacto_texto: "Escríbeme por WhatsApp. Fabrico incubadoras y te oriento con tu incubación.",
+        contacto_comprar: "🥚 Quiero una incubadora",
+        contacto_consulta: "💬 Tengo una consulta",
+        mensaje_comprar: "Hola Felipe, vengo de la app INCUBA ELECTRO TRACE. Quiero información sobre tus incubadoras.",
+        mensaje_consulta: "Hola Felipe, vengo de la app INCUBA ELECTRO TRACE. Tengo una consulta sobre mi incubación:",
+
+        guia_titulo: "📘 Guía básica de incubación",
+        guia_texto: "Tu primera nidada, paso a paso: PDF de 16 páginas en letra grande, con tabla de los 21 días, errores comunes, checklist para imprimir y acceso a mi curso en video.",
+        guia_idioma: "",
+        guia_chile: "Comprar desde Chile · {p}",
+        guia_otro: "Comprar desde otro país · {p}",
+        guia_paypal: "En PayPal toca «Enviar» y manda {p} a:",
+        guia_despues: "Después de pagar, envíame el comprobante y tu correo. Ahí recibirás la guía.",
+        guia_comprobante: "✅ Ya pagué: enviar comprobante",
+        mensaje_guia: "Hola Felipe, compré la guía básica de incubación desde la app INCUBA ELECTRO TRACE. Adjunto el comprobante. Mi correo es:",
+        contacto_precios: "📄 Ver modelos y precios",
+        contacto_redes: "🔗 Redes y más de Aves Teno",
+        mejorar_texto: "¿Quieres mejorar tu próximo resultado? En la guía explico los errores más comunes y cómo solucionarlos.",
+        mejorar_boton: "📘 Ver la guía"
     },
 
 
@@ -452,7 +473,28 @@ const TEXTOS = {
         x_peso: "Peso (g)",
         x_archivo: "todas_as_incubacoes",
         x_respaldo: "Backup",
-        x_avisos: "Avisos"
+        x_avisos: "Avisos",
+
+        contacto_titulo: "Precisa de uma chocadeira ou de ajuda?",
+        contacto_texto: "Fale comigo pelo WhatsApp. Fabrico chocadeiras e oriento você na sua incubação.",
+        contacto_comprar: "🥚 Quero uma chocadeira",
+        contacto_consulta: "💬 Tenho uma dúvida",
+        mensaje_comprar: "Olá, Felipe! Venho do aplicativo INCUBA ELECTRO TRACE. Quero informações sobre as suas chocadeiras.",
+        mensaje_consulta: "Olá, Felipe! Venho do aplicativo INCUBA ELECTRO TRACE. Tenho uma dúvida sobre a minha incubação:",
+
+        guia_titulo: "📘 Guia básico de incubação",
+        guia_texto: "Sua primeira ninhada, passo a passo: PDF de 16 páginas com letra grande, tabela dos 21 dias, erros comuns, checklist para imprimir e acesso ao meu curso em vídeo.",
+        guia_idioma: "O guia e o curso estão em espanhol.",
+        guia_chile: "Comprar do Chile · {p}",
+        guia_otro: "Comprar de outro país · {p}",
+        guia_paypal: "No PayPal, toque em «Enviar» e mande {p} para:",
+        guia_despues: "Depois de pagar, envie-me o comprovante e o seu e-mail. É nele que você receberá o guia.",
+        guia_comprobante: "✅ Já paguei: enviar comprovante",
+        mensaje_guia: "Olá, Felipe! Comprei o guia básico de incubação pelo aplicativo INCUBA ELECTRO TRACE. Envio o comprovante. Meu e-mail é:",
+        contacto_precios: "📄 Ver modelos e preços (em espanhol)",
+        contacto_redes: "🔗 Redes e mais da Aves Teno",
+        mejorar_texto: "Quer melhorar seu próximo resultado? No guia explico os erros mais comuns e como resolvê-los.",
+        mejorar_boton: "📘 Ver o guia"
     },
 
 
@@ -677,7 +719,28 @@ const TEXTOS = {
         x_peso: "Weight (g)",
         x_archivo: "all_incubations",
         x_respaldo: "Backup",
-        x_avisos: "Reminders"
+        x_avisos: "Reminders",
+
+        contacto_titulo: "Need an incubator or some help?",
+        contacto_texto: "Message me on WhatsApp. I build incubators and can guide you with your incubation.",
+        contacto_comprar: "🥚 I want an incubator",
+        contacto_consulta: "💬 I have a question",
+        mensaje_comprar: "Hi Felipe, I found you through the INCUBA ELECTRO TRACE app. I would like information about your incubators.",
+        mensaje_consulta: "Hi Felipe, I found you through the INCUBA ELECTRO TRACE app. I have a question about my incubation:",
+
+        guia_titulo: "📘 Basic incubation guide",
+        guia_texto: "Your first hatch, step by step: a 16-page large-print PDF with a 21-day table, common mistakes, a printable checklist and access to my video course.",
+        guia_idioma: "The guide and the course are in Spanish.",
+        guia_chile: "Buy from Chile · {p}",
+        guia_otro: "Buy from another country · {p}",
+        guia_paypal: "In PayPal, tap “Send” and send {p} to:",
+        guia_despues: "After paying, send me the receipt and your email address. That is where you will receive the guide.",
+        guia_comprobante: "✅ I have paid: send receipt",
+        mensaje_guia: "Hi Felipe, I bought the basic incubation guide through the INCUBA ELECTRO TRACE app. Here is the receipt. My email is:",
+        contacto_precios: "📄 See models and prices (in Spanish)",
+        contacto_redes: "🔗 Aves Teno social media and more",
+        mejorar_texto: "Want a better result next time? The guide explains the most common mistakes and how to fix them.",
+        mejorar_boton: "📘 See the guide"
     }
 
 };

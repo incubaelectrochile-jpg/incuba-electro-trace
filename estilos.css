@@ -1018,3 +1018,93 @@ summary:focus-visible {
     }
 
 }
+
+
+/* =========================================================
+   CONTACTO
+========================================================= */
+
+.contacto {
+    margin-top: 25px;
+    border-top: 5px solid #e0a526;
+}
+
+.contacto h2 {
+    margin-bottom: 8px;
+}
+
+.contacto p {
+    margin-bottom: 18px;
+}
+
+.btn-whatsapp {
+    display: block;
+    margin-top: 10px;
+    padding: 14px 18px;
+    border: 2px solid #1f5c3a;
+    border-radius: 9px;
+    background: #1f5c3a;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-whatsapp.claro {
+    background: white;
+    color: #1f5c3a;
+}
+
+.firma-incuba {
+    font-size: 16px;
+}
+
+.firma-incuba a {
+    display: inline-block;
+    padding: 6px 0;
+    color: white;
+}
+
+a:focus-visible {
+    outline: 3px solid #e0a526;
+    outline-offset: 2px;
+}
+
+
+/* =========================================================
+   GUÍA
+========================================================= */
+
+.otro-pais summary {
+    cursor: pointer;
+    list-style: none;
+}
+
+.otro-pais summary::-webkit-details-marker {
+    display: none;
+}
+
+.otro-pais p {
+    margin: 12px 0 0;
+}
+
+.contacto .correo-paypal {
+    margin: 4px 0 14px;
+    font-size: 18px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+    user-select: all;
+}
+
+.contacto .despues-pago {
+    margin: 20px 0 0;
+}
+
+.mejorar {
+    margin: 20px 0 0;
+}
+
+.mejorar p {
+    margin-bottom: 12px;
+}
