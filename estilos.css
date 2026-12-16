@@ -605,3 +605,416 @@ hr {
     }
 
 }
+
+/* =========================================================
+   ETAPAS REGISTRADAS Y SIGUIENTE PENDIENTE
+========================================================= */
+
+.etapa.registrada {
+    border-top-color: #1f5c3a;
+}
+
+.etapa.registrada .numero-etapa {
+    background: #1f5c3a;
+    color: white;
+}
+
+.etapa.activa {
+    border-top-color: #e0a526;
+}
+
+.etapa.activa .numero-etapa {
+    background: #fbeecb;
+    color: #5c4207;
+}
+
+.lote h3,
+.titulo-pantalla h2 {
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   RESPALDO
+========================================================= */
+
+.estado-respaldo {
+    margin: 15px 0;
+    padding: 12px 15px;
+    border-radius: 8px;
+    background: #eef6f0;
+    color: #1f5c3a;
+    font-weight: bold;
+}
+
+.estado-respaldo.pendiente {
+    background: #fbeecb;
+    color: #5c4207;
+}
+
+.acciones-respaldo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.acciones-respaldo button {
+    font-size: 16px;
+    min-height: 46px;
+}
+
+
+/* =========================================================
+   PÉRDIDA DE HUMEDAD SUGERIDA
+========================================================= */
+
+.btn-humedad {
+    display: block;
+    width: 100%;
+    min-height: 56px;
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+#panelPesaje h2 {
+    margin-bottom: 10px;
+}
+
+.campos-pesaje {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    align-items: end;
+    margin-top: 20px;
+}
+
+#panelPesaje .campo input {
+    font-size: 18px;
+}
+
+.peso-sugerido {
+    background: #e7f1eb;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #26332c;
+}
+
+.peso-sugerido span {
+    display: block;
+}
+
+.peso-sugerido strong {
+    display: block;
+    font-size: 42px;
+    line-height: 1.25;
+    color: #1f5c3a;
+}
+
+.consejo {
+    border-radius: 12px;
+    padding: 16px 18px;
+    background: #e7f1eb;
+}
+
+.consejo strong {
+    font-size: 18px;
+}
+
+.consejo.baja,
+.consejo.alerta {
+    background: #fbeecb;
+}
+
+.consejo.alta {
+    background: #fbe3e0;
+}
+
+.tabla-dias {
+    margin-top: 25px;
+}
+
+.tabla-dias summary {
+    cursor: pointer;
+    padding: 10px 0;
+    font-weight: bold;
+    color: #1f5c3a;
+}
+
+.tabla-dias table {
+    width: 100%;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+}
+
+.tabla-dias th,
+.tabla-dias td {
+    padding: 9px 8px;
+    text-align: right;
+    border-bottom: 1px solid #dce3de;
+}
+
+.tabla-dias th:first-child,
+.tabla-dias td:first-child {
+    text-align: left;
+}
+
+.tabla-dias .hoy {
+    background: #fbeecb;
+    font-weight: bold;
+}
+
+.nota {
+    margin: 15px 0;
+    color: #526158;
+}
+
+
+.enlace-recuperar {
+    display: block;
+    margin: 0 auto;
+    padding: 12px;
+    background: none;
+    color: #1f5c3a;
+    font-size: 16px;
+    text-decoration: underline;
+}
+
+
+/* =========================================================
+   CUENTA DE HUEVOS POR ETAPA
+========================================================= */
+
+.estado-lote {
+    margin-top: 6px;
+    font-weight: bold;
+}
+
+.lote .estado-lote {
+    color: #1f5c3a;
+}
+
+.btn-excel-todas {
+    width: 100%;
+    min-height: 48px;
+    font-size: 16px;
+}
+
+.huevos-antes {
+    font-size: 18px;
+}
+
+.campo-cantidad {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.campo-cantidad label {
+    margin: 0;
+}
+
+.campo-cantidad input {
+    flex: 0 0 100px;
+    width: 100px;
+    font-size: 18px;
+    text-align: center;
+}
+
+#cuentaEtapa {
+    margin: 18px 0;
+}
+
+.tabla-cuenta {
+    width: 100%;
+    margin-bottom: 20px;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+}
+
+.tabla-cuenta th,
+.tabla-cuenta td {
+    padding: 11px 6px;
+    text-align: right;
+    vertical-align: top;
+    border-bottom: 1px solid #dce3de;
+}
+
+.tabla-cuenta th:first-child,
+.tabla-cuenta td:first-child {
+    text-align: left;
+}
+
+.tabla-cuenta td:first-child span {
+    display: block;
+    color: #526158;
+}
+
+
+/* =========================================================
+   IDIOMA, AVISOS, MODO PERSONALIZADO Y FICHA
+========================================================= */
+
+.selector-idioma {
+    margin-left: auto;
+    min-height: 44px;
+    padding: 8px 10px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 8px;
+    background: #1f5c3a;
+    color: white;
+    font: inherit;
+    font-size: 16px;
+}
+
+button:focus-visible,
+.selector-idioma:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #e0a526;
+    outline-offset: 2px;
+}
+
+.aviso {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 14px 16px;
+    border-radius: 10px;
+    background: #fbeecb;
+    color: #4a3505;
+    font-size: 16px;
+    line-height: 1.4;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.opciones-ave {
+    border: none;
+}
+
+.opciones-ave legend {
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #34483c;
+}
+
+.opciones-ave label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 52px;
+    margin-bottom: 8px;
+    padding: 10px 14px;
+    border: 1px solid #c8d2cc;
+    border-radius: 10px;
+    background: #fbfcfb;
+    cursor: pointer;
+}
+
+.opciones-ave label:has(input:checked) {
+    border-color: #1f5c3a;
+    background: #e7f1eb;
+}
+
+.opciones-ave input {
+    width: 20px;
+    height: 20px;
+    flex: none;
+    accent-color: #1f5c3a;
+}
+
+.recordatorio {
+    margin: 0 0 20px;
+    padding: 14px 16px;
+    border-radius: 10px;
+    background: #fbeecb;
+    color: #4a3505;
+}
+
+.campo .nota {
+    margin: 6px 0 0;
+}
+
+.campo input,
+.campo textarea {
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.ficha > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 10px 0;
+    border-bottom: 1px solid #dce3de;
+}
+
+.ficha > div:last-child {
+    border-bottom: none;
+}
+
+.ficha dt {
+    color: #526158;
+}
+
+.ficha dd {
+    font-weight: bold;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.tarjeta.ficha {
+    padding: 12px 25px;
+}
+
+.btn-calendario {
+    width: 100%;
+    min-height: 48px;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+
+    .header-contenido {
+        flex-wrap: wrap;
+    }
+
+    .header-texto {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .header-contenido {
+        position: relative;
+        padding-bottom: 52px;
+    }
+
+    .selector-idioma {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+    }
+
+    .linea-tiempo {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .etapa {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 14px 10px;
+    }
+
+    .etapa button {
+        margin-top: auto;
+        width: 100%;
+        min-height: 44px;
+    }
+
+}
