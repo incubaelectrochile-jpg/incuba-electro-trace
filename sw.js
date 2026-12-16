@@ -1,6 +1,6 @@
 /* INCUBA ELECTRO TRACE — funcionamiento sin conexión */
 
-const CACHE_NAME = "incuba-electro-trace-v3";
+const CACHE_NAME = "incuba-electro-trace-v5";
 
 const ARCHIVOS = [
     "./",
@@ -29,7 +29,11 @@ self.addEventListener("install", function(event) {
                 .then(function(r) { return cache.put(EXCEL, r); })
                 .catch(function() {});
 
-            return cache.addAll(ARCHIVOS);
+            return cache.addAll(
+                ARCHIVOS.map(function(archivo) {
+                    return new Request(archivo, { cache: "reload" });
+                })
+            );
 
         })
     );
@@ -68,8 +72,22 @@ self.addEventListener("fetch", function(event) {
         return;
     }
 
+    /*
+       Para los archivos propios pregunta siempre si hay una versión
+       nueva, así no se mezclan archivos nuevos con antiguos.
+    */
+
+    const propio =
+        new URL(event.request.url).origin === self.location.origin;
+
+    const pedido =
+        propio
+            ? fetch(event.request, { cache: "no-cache" })
+            : fetch(event.request);
+
+
     event.respondWith(
-        fetch(event.request)
+        pedido
             .then(function(respuesta) {
 
                 if (respuesta.ok || respuesta.type === "opaque") {
@@ -88,9 +106,16 @@ self.addEventListener("fetch", function(event) {
 
             })
             .catch(function() {
-                return caches.match(event.request).then(function(guardada) {
-                    return guardada || Response.error();
-                });
+                return caches.match(event.request)
+                    .then(function(guardada) {
+                        return guardada ||
+                            caches.match(event.request, {
+                                ignoreSearch: true
+                            });
+                    })
+                    .then(function(guardada) {
+                        return guardada || Response.error();
+                    });
             })
     );
 
