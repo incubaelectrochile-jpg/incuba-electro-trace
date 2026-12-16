@@ -1108,3 +1108,10 @@ a:focus-visible {
 .mejorar p {
     margin-bottom: 12px;
 }
+
+.contacto .guia-costo {
+    margin-bottom: 14px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #1f5c3a;
+}
